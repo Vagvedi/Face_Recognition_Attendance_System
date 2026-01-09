@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+Images_Attendance/
+
+
+# Attendance data
+Attendance.csv
+
+# MediaPipe / TensorFlow cache
+*.tflite
+*.onnx
+*.h5
+
+# IDE
+.vscode/
+.idea/
+
+# Webcam temp
+*.mp4
