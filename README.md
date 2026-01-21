@@ -124,6 +124,8 @@ Contributions are welcome! Feel free to:
 
 This project is open source and available for educational and commercial use.
 
+
+
 ## 💡 Tips for Best Results
 
 - Ensure good lighting conditions
